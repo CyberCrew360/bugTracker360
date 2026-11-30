@@ -32,3 +32,5 @@ git tag -a v1.0 -m "Initial stable release"
 git push origin v1.0
 
 Project setup and version control workflow documented.
+
+Document hotfix workflow
